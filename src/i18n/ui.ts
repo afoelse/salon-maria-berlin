@@ -275,8 +275,8 @@ export const ui = {
         {
           h: '3. Hosting und Server-Logfiles',
           p: [
-            'Diese Website wird bei einem externen Dienstleister gehostet (Danube Data). Die Server stehen in Falkenstein, Deutschland. Beim Aufruf der Seiten werden durch den Anbieter automatisch Informationen in sogenannten Server-Logfiles erfasst, die Ihr Browser übermittelt: IP-Adresse, Datum und Uhrzeit des Zugriffs, aufgerufene Seite, übertragene Datenmenge, Browsertyp und Betriebssystem.',
-            'Diese Daten dienen der technischen Bereitstellung und Sicherheit der Website. Rechtsgrundlage ist unser berechtigtes Interesse an einem stabilen und sicheren Betrieb (Art. 6 Abs. 1 lit. f DSGVO). Mit dem Hosting-Anbieter besteht ein Vertrag zur Auftragsverarbeitung gemäß Art. 28 DSGVO. Da sich die Server in Deutschland befinden, findet keine Übermittlung Ihrer Daten in ein Drittland statt.',
+            'Diese Website wird bei der IONOS SE, Elgendorfer Straße 57, 56410 Montabaur, Deutschland, gehostet. Die Verarbeitung erfolgt in Rechenzentren innerhalb der Europäischen Union; eine Übermittlung personenbezogener Daten in Drittländer findet nicht statt. Mit IONOS besteht ein Vertrag über die Auftragsverarbeitung gemäß Art. 28 DSGVO, der sicherstellt, dass die Daten ausschließlich nach unserer Weisung und unter Einhaltung der DSGVO verarbeitet werden.',
+            'Beim Aufruf der Website erfasst IONOS automatisch technische Informationen in sogenannten Server-Logfiles (z. B. IP-Adresse, Datum und Uhrzeit des Zugriffs, aufgerufene Seite, Referrer-URL, Browsertyp und Betriebssystem). Diese Daten dienen ausschließlich der technischen Sicherheit und Stabilität der Website, werden nicht mit anderen Datenquellen zusammengeführt und nach kurzer Zeit automatisch gelöscht. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO; unser berechtigtes Interesse liegt im sicheren und fehlerfreien Betrieb der Website.',
           ],
         },
         {
@@ -311,7 +311,7 @@ export const ui = {
         },
       ],
       note: 'Diese Seite liegt in deutscher Sprache in ihrer rechtsverbindlichen Fassung vor. Die deutsche Version ist maßgeblich.',
-      stand: 'Stand: Juni 2026',
+      stand: 'Stand: Dezember 2026',
     },
   },
 
